@@ -1,0 +1,42 @@
+# Publish the lesson calendar to GitHub Pages whenever the schedule changes.
+# Subscribe at: webcal://michaelesmith.github.io/wvbc-childrens-church/childrens-church.ics
+name: Publish calendar
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - plans.csv
+      - ics.js
+      - lib/**
+      - .github/workflows/calendar.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}childrens-church.ics
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      # ics.js has no npm dependencies, so no install step is needed.
+      - run: node ics.js --all -o site/childrens-church.ics
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -35,10 +35,10 @@ Lesson plans for children's church.
 | [2026-12-06](lessons/2026-12-06.md) | The Promised King — "God Keeps His Promises" | [Isaiah 9:2, 6-7](https://www.bible.com/bible/111/ISA.9.2-7.NIV) | Michael & Amy | Ready |
 | [2026-12-13](lessons/2026-12-13.md) | Good News of Great Joy — "Go and Tell" | [Luke 2:8-20](https://www.bible.com/bible/111/LUK.2.8-20.NIV) | Kase & Amayalei | Ready |
 | [2026-12-20](lessons/2026-12-20.md) | God So Loved the World — "Jesus Is God's Gift of Love" | [Luke 2:1-7](https://www.bible.com/bible/111/LUK.2.1-7.NIV); [John 3:16](https://www.bible.com/bible/111/JHN.3.16.NIV) | Kase & Amayalei | Ready |
-| [2027-01-03](lessons/2027-01-03.md) | Creation — "God Made Everything" | [Genesis 1:1-2:3](https://www.bible.com/bible/111/GEN.1.NIV) |  | Draft |
-| [2027-01-10](lessons/2027-01-10.md) | Noah's Ark — "Trust and Obey" | [Genesis 6:9-9:17](https://www.bible.com/bible/111/GEN.6.NIV) |  | Draft |
-| [2027-01-17](lessons/2027-01-17.md) | God's Promise to Abraham — "Trusting God's Promises" | [Genesis 12:1-5](https://www.bible.com/bible/111/GEN.12.1-5.NIV); [Genesis 15:1-6](https://www.bible.com/bible/111/GEN.15.1-6.NIV) |  | Draft |
-| [2027-01-24](lessons/2027-01-24.md) | Joseph — "God Uses Bad for Good" | [Genesis 37:3-28](https://www.bible.com/bible/111/GEN.37.3-28.NIV); [Genesis 50:15-21](https://www.bible.com/bible/111/GEN.50.15-21.NIV) |  | Draft |
+| [2027-01-03](lessons/2027-01-03.md) | Creation — "God Made Everything" | [Genesis 1:1-2:3](https://www.bible.com/bible/111/GEN.1.NIV) | Michael & Amy | Draft |
+| [2027-01-10](lessons/2027-01-10.md) | Noah's Ark — "Trust and Obey" | [Genesis 6:9-9:17](https://www.bible.com/bible/111/GEN.6.NIV) | Kase & Amayalei | Draft |
+| [2027-01-17](lessons/2027-01-17.md) | God's Promise to Abraham — "Trusting God's Promises" | [Genesis 12:1-5](https://www.bible.com/bible/111/GEN.12.1-5.NIV); [Genesis 15:1-6](https://www.bible.com/bible/111/GEN.15.1-6.NIV) | Michael & Amy | Draft |
+| [2027-01-24](lessons/2027-01-24.md) | Joseph — "God Uses Bad for Good" | [Genesis 37:3-28](https://www.bible.com/bible/111/GEN.37.3-28.NIV); [Genesis 50:15-21](https://www.bible.com/bible/111/GEN.50.15-21.NIV) | Kase & Amayalei | Draft |
 | [2027-02-07](lessons/2027-02-07.md) | Moses and the Red Sea — "God Makes a Way" | [Exodus 2:1-10](https://www.bible.com/bible/111/EXO.2.1-10.NIV); [Exodus 3:1-12](https://www.bible.com/bible/111/EXO.3.1-12.NIV); [Exodus 14:10-31](https://www.bible.com/bible/111/EXO.14.10-31.NIV) |  | Draft |
 | [2027-02-14](lessons/2027-02-14.md) | God Chooses David — "God Looks at the Heart" | [1 Samuel 16:1-13](https://www.bible.com/bible/111/1SA.16.1-13.NIV) |  | Draft |
 | [2027-02-21](lessons/2027-02-21.md) | Jonah and the Big Fish — "Three Days and a Second Chance" | [Jonah 1:1-3:10](https://www.bible.com/bible/111/JON.1.NIV); [Matthew 12:40](https://www.bible.com/bible/111/MAT.12.40.NIV) |  | Draft |
@@ -66,6 +66,47 @@ Each lesson is scaled to fill two Letter pages (with a warning if that takes a
 font under 10pt), with the date and leaders in the page header and a small
 last week / next week recap above the title (taken from the previous and next
 lessons in `lessons/`).
+
+## Calendar (.ics)
+
+```sh
+npm run ics                                # today through the last date in plans.csv
+npm run ics -- 2027-01-01 2027-03-31       # only this range
+node ics.js 2027-01-01 -o ~/Desktop/church.ics  # choose the output file
+```
+
+Writes `output/childrens-church.ics` with one 11:00 AM–12:00 PM event per
+lesson, titled with the leaders' initials and short topic (e.g. "M&A Creation").
+The description has the full topic, leaders and scripture. Each event's ID is
+based on its date, so re-importing an updated file updates those events
+instead of adding duplicates.
+
+### Subscribe
+
+Every push to `main` that changes `plans.csv` republishes the full calendar
+(past and future lessons) to GitHub Pages. Subscribe once and it stays up to
+date, including changed and removed lessons:
+
+**webcal://michaelesmith.github.io/wvbc-childrens-church/childrens-church.ics**
+
+- **iPhone/iPad:** tap the link, or Settings → Calendar → Accounts → Add Account
+  → Other → Add Subscribed Calendar, and paste the link.
+- **Mac:** Calendar → File → New Calendar Subscription, paste the link, set
+  Location to iCloud (so it syncs to your phone) and Auto-refresh to every hour.
+- **Android (Google Calendar):** the app can't add subscriptions, so do it once
+  on a computer (or a phone browser in desktop mode):
+  1. Go to [calendar.google.com](https://calendar.google.com) signed in to the
+     same Google account as your phone.
+  2. Next to **Other calendars**, click **+** → **From URL**.
+  3. Paste `https://michaelesmith.github.io/wvbc-childrens-church/childrens-church.ics`
+     and click **Add calendar**.
+  4. On the phone, open Google Calendar → Settings → find the new calendar and
+     make sure **Sync** is on.
+
+  Google refreshes subscribed calendars on its own schedule, so changes can
+  take up to a day to appear.
+
+Subscribed calendars are read-only; change `plans.csv` instead.
 
 ## Scripture
 

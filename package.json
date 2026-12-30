@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "node generate.js"
+    "generate": "node generate.js",
+    "ics": "node ics.js"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

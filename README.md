@@ -35,10 +35,10 @@ Lesson plans for children's church.
 | [2026-12-06](lessons/2026-12-06.md) | The Promised King — "God Keeps His Promises" | [Isaiah 9:2, 6-7](https://www.bible.com/bible/111/ISA.9.2-7.NIV) | Michael & Amy | Ready |
 | [2026-12-13](lessons/2026-12-13.md) | Good News of Great Joy — "Go and Tell" | [Luke 2:8-20](https://www.bible.com/bible/111/LUK.2.8-20.NIV) | Kase & Amayalei | Ready |
 | [2026-12-20](lessons/2026-12-20.md) | God So Loved the World — "Jesus Is God's Gift of Love" | [Luke 2:1-7](https://www.bible.com/bible/111/LUK.2.1-7.NIV); [John 3:16](https://www.bible.com/bible/111/JHN.3.16.NIV) | Kase & Amayalei | Ready |
-| [2027-01-03](lessons/2027-01-03.md) | Creation — "God Made Everything" | [Genesis 1:1-2:3](https://www.bible.com/bible/111/GEN.1.NIV) | Michael & Amy | Draft |
-| [2027-01-10](lessons/2027-01-10.md) | Noah's Ark — "Trust and Obey" | [Genesis 6:9-9:17](https://www.bible.com/bible/111/GEN.6.NIV) | Kase & Amayalei | Draft |
-| [2027-01-17](lessons/2027-01-17.md) | God's Promise to Abraham — "Trusting God's Promises" | [Genesis 12:1-5](https://www.bible.com/bible/111/GEN.12.1-5.NIV); [Genesis 15:1-6](https://www.bible.com/bible/111/GEN.15.1-6.NIV) | Michael & Amy | Draft |
-| [2027-01-24](lessons/2027-01-24.md) | Joseph — "God Uses Bad for Good" | [Genesis 37:3-28](https://www.bible.com/bible/111/GEN.37.3-28.NIV); [Genesis 50:15-21](https://www.bible.com/bible/111/GEN.50.15-21.NIV) | Kase & Amayalei | Draft |
+| [2027-01-03](lessons/2027-01-03.md) | Creation — "God Made Everything" | [Genesis 1:1-2:3](https://www.bible.com/bible/111/GEN.1.NIV) | Michael & Amy | Ready |
+| [2027-01-10](lessons/2027-01-10.md) | Noah's Ark — "Trust and Obey" | [Genesis 6:9-9:17](https://www.bible.com/bible/111/GEN.6.NIV) | Kase & Amayalei | Ready |
+| [2027-01-17](lessons/2027-01-17.md) | God's Promise to Abraham — "Trusting God's Promises" | [Genesis 12:1-5](https://www.bible.com/bible/111/GEN.12.1-5.NIV); [Genesis 15:1-6](https://www.bible.com/bible/111/GEN.15.1-6.NIV) | Michael & Amy | Ready |
+| [2027-01-24](lessons/2027-01-24.md) | Joseph — "God Uses Bad for Good" | [Genesis 37:3-28](https://www.bible.com/bible/111/GEN.37.3-28.NIV); [Genesis 50:15-21](https://www.bible.com/bible/111/GEN.50.15-21.NIV) | Kase & Amayalei | Ready |
 | [2027-02-07](lessons/2027-02-07.md) | Moses and the Red Sea — "God Makes a Way" | [Exodus 2:1-10](https://www.bible.com/bible/111/EXO.2.1-10.NIV); [Exodus 3:1-12](https://www.bible.com/bible/111/EXO.3.1-12.NIV); [Exodus 14:10-31](https://www.bible.com/bible/111/EXO.14.10-31.NIV) |  | Draft |
 | [2027-02-14](lessons/2027-02-14.md) | God Chooses David — "God Looks at the Heart" | [1 Samuel 16:1-13](https://www.bible.com/bible/111/1SA.16.1-13.NIV) |  | Draft |
 | [2027-02-21](lessons/2027-02-21.md) | Jonah and the Big Fish — "Three Days and a Second Chance" | [Jonah 1:1-3:10](https://www.bible.com/bible/111/JON.1.NIV); [Matthew 12:40](https://www.bible.com/bible/111/MAT.12.40.NIV) |  | Draft |
